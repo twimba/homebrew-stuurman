@@ -12,15 +12,15 @@ class StuurmanUnstable < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/twimba/homebrew-stuurman/releases/download/v0.12.0-rc.15/stuurman_v0.12.0-rc.15_darwin_arm64.tar.gz"
-      sha256 "9fc20cec49e36ddca982a83114e11de1c4908bd525d017ae49906d0cd3e8bce7"
+      url "https://github.com/twimba/homebrew-stuurman/releases/download/v0.12.0/stuurman_v0.12.0_darwin_arm64.tar.gz"
+      sha256 "9dc6e31b4630c84b568fd7440edcff173ca896894dbe87e05db46310d633c77d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/twimba/homebrew-stuurman/releases/download/v0.12.0-rc.15/stuurman_v0.12.0-rc.15_linux_arm64.tar.gz"
-      sha256 "8dc269a1cfe38e3a66956550b946bd13bea75e957595d72b5ddd075c9114cb23"
+      url "https://github.com/twimba/homebrew-stuurman/releases/download/v0.12.0/stuurman_v0.12.0_linux_arm64.tar.gz"
+      sha256 "aadead15ed7b9711ab4fe9e11c6d4b69bfbc3d11579fb7ec7c9489413d6fa9ac"
     end
   end
 
@@ -36,6 +36,6 @@ class StuurmanUnstable < Formula
   end
 
   test do
-    assert_match "stuurman v0.12.0-rc.15", shell_output("#{bin}/stuurman-unstable version")
+    assert_match "stuurman v0.12.0", shell_output("#{bin}/stuurman-unstable version")
   end
 end
